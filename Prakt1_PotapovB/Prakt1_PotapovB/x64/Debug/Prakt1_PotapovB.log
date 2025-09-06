@@ -1,0 +1,4 @@
+﻿  Prakt1_PotapovB.cpp
+C:\Users\st310-07\Desktop\Prakt1_PotapovB\Prakt1_PotapovB.cpp(11,18): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\Users\st310-07\Desktop\Prakt1_PotapovB\Prakt1_PotapovB.cpp(16,21): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+  Prakt1_PotapovB.vcxproj -> C:\Users\st310-07\Desktop\Prakt1_PotapovB\x64\Debug\Prakt1_PotapovB.exe
